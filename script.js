@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Reset chat content to initial state
         chatBody.innerHTML = `
             <div class="message bot">
-                ¡Hola! Soy tu asistente de Acustia Oriental. He reiniciado el chat por inactividad. ¿En qué puedo ayudarte hoy?
+                ¡Hola! Soy tu asistente de <strong>Otoaudire Centro Audiológico</strong>. He reiniciado el chat por inactividad. ¿En qué puedo ayudarte hoy?
             </div>
         `;
     }
